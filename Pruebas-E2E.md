@@ -5,7 +5,7 @@
 | Pros | Contras |
 |------|-------|
 | Los pasos son más fáciles de crear en el código | Más lenta la ejecución ya que ejecuta escenarios secuencialmente |
-|  |  |
+| Existe documentación y ejemplos que permiten ser guía para pruebas |  |
 |  |  |
 
 ### Kraken
