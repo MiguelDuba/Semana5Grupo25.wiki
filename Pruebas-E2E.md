@@ -13,7 +13,6 @@
 |------|-------|
 | Mayor facilidad para reutilizar código por medio de lenguajes de especificación | Dificultad para conseguir documentación y soporte si hay errores de ejecución |
 | Más rápida la ejecución ya que puede ejecutar escenarios en paralelo | Puede haber conflictos entre escenarios si se ejecutan en paralelo |
-|  |  |
-
-
+| Durante la ejecución se puede dar tiempo de espera largo para inspeccionar la página y referenciar el elemento buscado | Si se tiene una página que actualiza los campos dinámicamente no se puede referenciar el campo con el id |
+| Al ejecutar escenarios en paralelo estos se pueden conectar entre si y esperar la respuesta del otro para evitar errores |  |
 
