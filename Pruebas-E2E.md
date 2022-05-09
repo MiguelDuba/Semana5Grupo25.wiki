@@ -6,6 +6,7 @@
 |------|-------|
 | Los pasos son más fáciles de crear en el código | Más lenta la ejecución ya que ejecuta escenarios secuencialmente |
 | Existe documentación y ejemplos que permiten ser guía para pruebas |  |
+| Permite una validacion de los elementos presentes de la pagina de manera especifica, no solo con el hecho de que este una tabla sino que ademas cuantos elementos tiene esta | En ocaciones al necesitan tante especificacion puede ser bastante dificil formar una prueba |
 |  |  |
 
 ### Kraken
