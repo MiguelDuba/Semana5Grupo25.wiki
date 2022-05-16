@@ -1,3 +1,16 @@
+## Diferencias encontradas en el reporte de incidencias
+
+Varias de las diferencias encontradas entre las versiones 3.41.9 y 4.41.3 de la aplicación Ghost se añadieron al registro de incidencias Jira ubicado en la siguiente URL:
+* https://proyectopruebasautomatizadas.atlassian.net/jira/projects
+* Nombre del proyecto: Reporte de Incidencias Aplicación Ghost.
+* Acceso:
+  * correo: smayav@outlook.com
+  * Usuario: UsuarioPrueba 
+  * Contraseña: UsuarioPrueba
+
+
+
+
 ## Pros y contras de las herramientas ResembleJs y BackstopJs
 
 
